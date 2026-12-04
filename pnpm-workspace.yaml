@@ -55,7 +55,7 @@ catalog:
   '@total-typescript/shoehorn': ^0.1.2
   '@types/fs-extra': ^11.0.4
   '@types/jsdom': ^21.1.7
-  '@types/leaflet': ^1.9.20
+  '@types/leaflet': ^1.9.23
   '@types/node': ^25.9.5
   '@types/semver': ^7.8.0
   '@types/three': ^0.186.0
